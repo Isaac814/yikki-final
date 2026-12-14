@@ -1,0 +1,9 @@
+{
+  "name": "Yikki",
+  "description": "Random video dating and stranger roulette matched by shared interests.",
+  "capabilities": [
+    "server",
+    "user",
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
